@@ -1,0 +1,19 @@
+# Core LangChain ecosystem
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+langchain-text-splitters>=0.3.8
+
+# Vector store
+faiss-cpu
+
+# Document loading
+pypdf
+
+# Environment variables
+python-dotenv
+
+# (Optional but commonly required dependencies)
+tqdm
+numpy

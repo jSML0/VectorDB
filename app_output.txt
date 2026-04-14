@@ -1,0 +1,36 @@
+$ C:/Users/jerry_sim/PythonProj/VectorDB/.venv/Scripts/python.exe c:/Users/jerry_sim/PythonProj/VectorDB/app.py
+Loading documents from documents...
+Found 1 PDF files: ['documents\\MeditationSummary.pdf']
+Loaded 0 text documents
+Loading PDF: documents\MeditationSummary.pdf
+  - Extracted 4 pages/documents from documents\MeditationSummary.pdf
+Total loaded documents: 4
+Creating FAISS vector database...
+Created 5 chunks
+FAISS vector database created successfully
+
+Chat initialized. Type 'exit' to quit.
+
+You: what is mindfulness
+
+Assistant: Mindfulness is a mental practice that involves being fully present and aware of the moment, paying attention to thoughts, feelings, and bodily sensations without judgment. It emphasizes awareness of the mind and body, allowing individuals to observe their experiences, such as breathing, with clarity and intention.
+
+In the context provided, mindfulness is described through practices like "mindfulness of breathing," where one focuses on their breath—recognizing and being aware of the quality of each breath, whether long or short. This practice helps cultivate knowledge and awareness, enabling individuals to maintain a sense of stability and presence without clinging to external distractions.      
+
+Additionally, mindfulness includes aspects such as insight into the impermanence of thoughts and feelings, the connection between mind and body, and fostering positive qualities like loving-kindness. Overall, mindfulness is about cultivating a deep awareness of the present moment, enhancing focus, and developing insight into the nature of one's experiences.
+
+You: give a summary of what meditation is about
+
+Assistant: Meditation is a practice aimed at training the mind and cultivating mindfulness, concentration, and insight. It encompasses several techniques, each with distinct focuses and goals:
+
+1. **Loving Kindness (Metta)**: This technique is about developing unconditional love and compassion, often likened to a mother's love for her child. It aims to reduce feelings of aversion and foster positive emotional states.
+
+2. **Mindfulness of the Body (Kayagata Sati)**: This involves being fully aware of the body and its sensations, acknowledging its processes (like breathing). Practitioners learn to contemplate the body both internally and externally and recognize the impermanence of bodily sensations.
+
+3. **Concentration (Samatha)**: This facet of meditation focuses on developing deep concentration through attention to the breath. Practitioners may engage in mindful breathing, distinguishing between long and short breaths, and calming the bodily processes to enhance mental clarity.
+
+4. **Insight (Vipassana)**: This approach centers on observing and understanding the nature of reality, particularly the impermanence of phenomena. It involves careful observation of arising and vanishing sensations and thoughts, leading to greater knowledge and awareness.
+
+Overall, meditation as a whole encourages practitioners to quiet the body and train the mind, fostering a state of calm and insight that can lead to personal growth and understanding of oneself and the world.
+
+You:
